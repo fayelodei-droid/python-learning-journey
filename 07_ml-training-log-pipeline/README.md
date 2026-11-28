@@ -44,6 +44,4 @@ The sample data is synthetic. Training metrics do not establish generalization p
 
 The parser expects a specific field order and decimal notation; scientific notation and integer-valued metric strings are not supported. Duplicate epochs are not resolved. Extremely large numeric strings may exceed float range; the parser does not explicitly check finiteness of loss. Accuracy ties select the first matching record. The report uses the smallest and largest recorded epoch numbers, not necessarily the actual start and end of training. Future improvements include configurable formats, finite-value checks, experiment IDs, richer file input, and visualization.
 
-## Learning and authorship
 
-The four core functions were developed by the learner through guided exercises and iterative feedback. AI assistance was used for code review, hints, packaging, file I/O, documentation and automated tests. This is a learning project, not a production monitoring tool.
